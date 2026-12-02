@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Laurence Ho&#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Commits  : 1686, Total PRs: 1085, Total PRs Merged: 1033, PRs Commented: 807, PRs Reviewed: 781</desc>
+        <desc id="descId">Total Commits  : 1697, Total PRs: 1086, Total PRs Merged: 1037, PRs Commented: 807, PRs Reviewed: 781</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 57.89131113043785;
+        stroke-dashoffset: 57.79242925724036;
       }
     }
   
